@@ -641,15 +641,17 @@ requires probabilities and can be tested on other domains.
 
 \section{Artifact}
 
-The artifact is a timestamped local workspace.  The script
-\texttt{scripts/trimcal\_eval.py} creates the datasets, corrupts train and
-calibration labels, fits all base models and calibrators, writes CSV result
-tables, generates figures, emits LaTeX tables, and packages the archive.  The
-main result table is \texttt{data/main\_results.csv}; paired bootstrap deltas
-are in \texttt{data/paired\_deltas.csv}; the clean-calibration oracle diagnostic
-is in \texttt{data/oracle\_results.csv}; figures are in \texttt{figures/}; and
-the paper source is in \texttt{papers/trimcal/}.  The artifact intentionally
-uses only local scikit-learn data and synthetic generators.
+The anonymous artifact is available at
+\url{https://anonymous.4open.science/r/lwcal-7A8E}.  It is a self-contained
+workspace.  The script \texttt{scripts/trimcal\_eval.py} creates the datasets,
+corrupts train and calibration labels, fits all base models and calibrators,
+writes CSV result tables, generates figures, emits LaTeX tables, and packages
+the archive.  The main result table is \texttt{data/main\_results.csv}; paired
+bootstrap deltas are in \texttt{data/paired\_deltas.csv}; the clean-calibration
+oracle diagnostic is in \texttt{data/oracle\_results.csv}; figures are in
+\texttt{figures/}; and the paper source is in \texttt{papers/trimcal/}.  The
+artifact intentionally uses only local scikit-learn data and synthetic
+generators.
 
 The exact reproduction command is:
 \begin{verbatim}
