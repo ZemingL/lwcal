@@ -1,0 +1,13 @@
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.swp
+*.tmp
+papers/trimcal/*.aux
+papers/trimcal/*.fdb_latexmk
+papers/trimcal/*.fls
+papers/trimcal/*.log
+papers/trimcal/*.out
+papers/trimcal/*.synctex.gz

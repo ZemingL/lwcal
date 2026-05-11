@@ -1,0 +1,14 @@
+\begin{tabular}{lrrrr}
+\toprule
+Method & ECE $\downarrow$ & Brier $\downarrow$ & NLL $\downarrow$ & AUC $\uparrow$\\
+\midrule
+Gated-LWCal & 0.122 & \textbf{0.125} & \textbf{0.396} & 0.895\\
+LWCal & \textbf{0.113} & 0.126 & 0.409 & 0.891\\
+Isotonic & 0.147 & 0.134 & 0.424 & 0.879\\
+Raw RF & 0.188 & 0.138 & 0.438 & \textbf{0.900}\\
+TrimCal-Beta & 0.146 & 0.138 & 0.441 & 0.896\\
+Platt & 0.187 & 0.147 & 0.457 & 0.880\\
+Beta & 0.189 & 0.149 & 0.461 & 0.878\\
+TrimCal-Iso & 0.125 & 0.134 & 0.487 & 0.858\\
+\bottomrule
+\end{tabular}

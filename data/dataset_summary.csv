@@ -1,0 +1,10 @@
+dataset,display,family,n_samples,n_features,positive_rate
+breast_cancer,Breast Cancer,real,569,30,0.6274165202108963
+wine_class0,Wine Class 0,real,178,13,0.33146067415730335
+wine_class2,Wine Class 2,real,178,13,0.2696629213483146
+digits_high,Digits High,real,1797,64,0.4986087924318308
+digits_even,Digits Even,real,1797,64,0.4958263772954925
+iris_versicolor,Iris Versicolor,real,150,4,0.3333333333333333
+synthetic_overlap,Synthetic Overlap,synthetic,1800,24,0.4961111111111111
+synthetic_sparse,Synthetic Sparse,synthetic,1900,72,0.5031578947368421
+synthetic_imbalance,Synthetic Imbalance,synthetic,2200,30,0.22454545454545455

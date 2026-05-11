@@ -1,0 +1,4 @@
+,ece,ece,ece,brier,brier,brier,nll,nll,nll,auc,auc,auc
+,mean,std,count,mean,std,count,mean,std,count,mean,std,count
+method,,,,,,,,,,,,
+clean_isotonic_oracle,0.05692639483092307,0.03998627675009202,432,0.1041365658180997,0.06410237891840267,432,0.34004621744044045,0.18645640166631627,432,0.8888340132662356,0.10057075197290997,432
